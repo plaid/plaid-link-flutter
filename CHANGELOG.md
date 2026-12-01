@@ -1,3 +1,18 @@
+## 1.5.0
+
+Updates the bundled iOS SDK. No Dart API changes; upgrading requires no code changes.
+
+### iOS
+
+Ships [LinkKit 7.5.0](https://github.com/plaid/plaid-link-ios/releases/tag/7.5.0).
+
+- Improvements to the credentials entry experience.
+- Accessibility updates.
+
+### Android
+
+No changes. The Android Link SDK stays at 6.4.0.
+
 ## 1.4.0
 
 Adds Swift Package Manager support for iOS. No Dart API changes; upgrading requires no code changes.
